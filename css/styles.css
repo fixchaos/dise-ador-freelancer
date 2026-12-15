@@ -5,13 +5,12 @@
     --primario: #FFC107;
     --secundario: #A78BFA;
     --gris: #757575;
-
-    --fuente-principal: 3.8rem;
 }
 
+/*Globales*/
 html {
     font-size: 62.5%;
-    box-sizing: border-box; /*ancho y alto incluyan contenido, padding y borde*/
+    box-sizing: border-box; /*ancho y alto incluyen contenido, padding y borde*/
 }
 
 /*Todos los elementos heredan el comportamiento box-sizing: border-box*/
@@ -24,6 +23,32 @@ body {
     font-family: 'Krub', sans-serif;
 }
 
+.contenedor {
+    max-width: 120rem; /*1200px*/
+    margin:  0 auto;
+}
+
+.boton {
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 1rem 3rem;
+    margin-top: 1rem;
+    font-size: 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: .5rem;
+    width: 90%;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .boton {
+        width: auto;
+    }
+}
+
+/*Tipografia*/
 h1 {
     font-size: 3.8rem;
 }
@@ -40,15 +65,12 @@ h1,h2,h3 {
     text-align: center;
 }
 
+/*Titulos*/
 .titulo span {
     font-size: 2rem;
 }
 
-.contenedor {
-    max-width: 120rem; /*1200px*/
-    margin:  0 auto;
-}
-
+/*Navegacion principal*/
 .nav-bg {
     background-color: var(--secundario);
 }
@@ -79,7 +101,7 @@ h1,h2,h3 {
     background-color: var(--primario);
     color: var(--oscuro);
 }
-
+/*Hero*/
 .hero {
     background-image:url(../img/hero.jpg);
     background-repeat: no-repeat;
@@ -107,7 +129,7 @@ h1,h2,h3 {
 
 }
 
-.ubicacion {
+.contenido-hero .ubicacion {
     display: flex;
     align-items: flex-end;
 }
