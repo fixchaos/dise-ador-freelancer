@@ -21,6 +21,7 @@ html {
 body {
     font-size: 16px;
     font-family: 'Krub', sans-serif;
+    background-image: linear-gradient(to top, #DFE9F3 0%, var(--blanco) 100%);
 }
 
 .contenedor {
@@ -46,6 +47,15 @@ body {
     .boton {
         width: auto;
     }
+}
+
+.sombra {
+  box-shadow:
+    0 5px 15px rgba(171, 171, 171, 0.68),
+    0 8px 24px rgba(0, 0, 0, 0.12);
+    background-color: var(--blanco);
+    padding: 2rem;
+    border-radius: 1rem;
 }
 
 /*Tipografia*/
@@ -108,6 +118,7 @@ h1,h2,h3 {
     background-size: cover;
     height: 450px;
     position: relative;
+    margin-bottom: 2rem;
 }
 
 .contenido-hero {
@@ -132,4 +143,8 @@ h1,h2,h3 {
 .contenido-hero .ubicacion {
     display: flex;
     align-items: flex-end;
+}
+
+fieldset {
+    border: 1px solid #000;
 }
